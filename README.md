@@ -19,4 +19,4 @@ The repository is organized by challenge difficulty. Each folder represents a di
 
 If you have a more efficient solution or improvements, feel free to fork the repository and submit a pull request. All contributions are welcome!
 
-Good lucjk and happy coding!
+Good luck and happy coding!
